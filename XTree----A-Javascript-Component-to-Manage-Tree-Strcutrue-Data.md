@@ -50,10 +50,15 @@ XTree Build Method for Developer to use:
 		<code>}</code><br/>
 		<code>else{alert('collapsing' + node.htmlTitle);}</code><br/>
 	<code>};</code><br/>
-	
+		<strong>7) hide and show children nodes from parent nodes</strong><br/>
+	<code>tree.hideChildNodesFromParentNode(parentNodeId);</code><br/>
+	<code>tree.showChildNodesFromParentNode(parentNodeId);</code><br/>
+	<strong>8) hide and remove children nodes from parent nodes</strong><br/> 
+	   so that we can update the children nodes by calling tree.addNodesForNode to refresh
+	   this method will update the cachedSelectedNodes storage while the hide and show won't update the cachedSelectedNodes<br/>
+	<code>tree.hideAndRemoveChildNodesFromParentNode(parentNodeId);</code><br/>
 	<strong>9) check a parent node has child nodes or not</strong><br/>
 	<code>tree.isChildNodesExisted(parentNodeId);</code><br/>
-	
 	<strong>10) delete a current node</strong><br/>
 	<code>function deleteTouchedNode(){</code><br/>
 		<code>var node = xtree.currentTouchedNode;</code><br/>
@@ -65,7 +70,6 @@ XTree Build Method for Developer to use:
 			<code>}</code><br/>
 		<code>}</code><br/>
 	<code>}</code><br/>
-	
 	<strong>11) update a current node htmlTitle</strong><br/>
 	<code>function updateTouchedNode(){</code><br/>
 		<code>var node = xtree.currentTouchedNode;</code><br/>
@@ -73,7 +77,6 @@ XTree Build Method for Developer to use:
 			<code>tree.updateHTMLTitleForNode(node.nodeId, "Update Node");</code><br/>
 		<code>}</code><br/>
 	<code>}</code><br/>
-	
 	<strong>12) add a node as a child to a current node</strong><br/>
 	<code>function createChildNode(){</code><br/>
 		<code>var node = xtree.currentTouchedNode;</code><br/>
@@ -83,11 +86,9 @@ XTree Build Method for Developer to use:
 			<code>tree.addNodesForNode(node.nodeId,nodes);</code><br/>
 		<code>}</code><br/>
 	<code>}</code><br/>
-	
 	<strong>13) get all selected node</strong><br/>
 		13.1) first call the function to fetch: <code>tree.captureSelectedState();</code><br/>
 		13.2) then use it in the array (return xtreeNode array): <code>var selectedNode = tree.cachedSelectedNodes</code><br/>
-		
 	<strong>14) select all direct parents based on a current id</strong><br/>
 		<code>tree.didSelectedNode = function(node, checked){</code><br/>
 			<code>if(checked){</code><br/>
@@ -97,7 +98,6 @@ XTree Build Method for Developer to use:
 				<code>tree.setAllParentNodesState(node.nodeId, checked);</code><br/>
 			<code>}</code><br/>
 		<code>};</code><br/>
-		
 	<strong>15) select all direct child based on a current id</strong><br/>
 		<code>tree.didSelectedNode = function(node, checked){</code><br/>
 			<code>if(checked){</code><br/>
@@ -107,5 +107,4 @@ XTree Build Method for Developer to use:
 				<code>tree.setAllChildNodesState(node.nodeId, checked);</code><br/>
 			<code>}</code><br/>
 		<code>};</code><br/>
-	
 	
