@@ -7,8 +7,8 @@ Download the zip file and include xtree.js and xtree.css, then everything should
 XTree Build Method for Developer to use:
 
    1) initialize the xtreeNode. there are two ways. new xtreeNode("node title", selected or not, <unique id>)
-       1.1) without node id -> new xtreeNode("Sports", false);
-       1.2) with node id -> new xtreeNode("Sports", false, "uniqueId"); 
+       <br/>1.1) without node id -> new xtreeNode("Sports", false);
+       <br/>1.2) with node id -> new xtreeNode("Sports", false, "uniqueId"); 
 
    2) load data and add nodes:
 	var request = {url:"http://www.google.com",method:"GET",data:null,header:null};
