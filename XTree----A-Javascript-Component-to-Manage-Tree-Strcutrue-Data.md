@@ -18,7 +18,7 @@ XTree Build Method for Developer to use:
        <br/>1.1) without node id -> <code> new xtreeNode("Sports", false); </code>
        <br/>1.2) with node id -> <code>new xtreeNode("Sports", false, "uniqueId"); </code>
 
-   <strong>2) load data and add nodes:</strong>
+   <strong>2) load data and add nodes:</strong><br/>
 		<code>var request = {url:"http://www.google.com",method:"GET",data:null,header:null};</code><br/>
 		<code>  tree.loadNodes(request,function(data,success){</code><br/>
 		<code>	var nodes = new Array();</code><br/>
@@ -28,11 +28,13 @@ XTree Build Method for Developer to use:
 		<code>	tree.addNodesForNode(null,nodes);</code><br/>
 		<code>});</code><br/>
 	
-   3) listen the node click event, it is different from selected. this just show the node is clicked
-   	tree.didClickedNode = function(node,expanded){
-		if(expanded){alert('expanded' + node.htmlTitle);}
-		else{alert('collapsed' + node.htmlTitle);}
-	};
+   <strong>3) listen the node click event</strong><br/>
+    it is different from selected. this just show the node is clicked<br/>
+   	<code>tree.didClickedNode = function(node,expanded){</code><br/>
+	<code>	if(expanded){alert('expanded' + node.htmlTitle);}</code><br/>
+	<code>	else{alert('collapsed' + node.htmlTitle);}</code><br/>
+	<code>};</code><br/>
+	
    4) listen the node is selected or not, it is different from click.
    	tree.didSelectedNode = function(node, checked){
 		if(checked){alert('checked' + node.htmlTitle);}
