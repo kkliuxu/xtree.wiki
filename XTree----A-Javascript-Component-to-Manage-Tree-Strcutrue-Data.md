@@ -4,7 +4,7 @@ XTree is an easy to use component for web developer to manage the directory tree
 
 Download the zip file and include xtree.js and xtree.css, then everything should work. no extra library is required.
 
-<iframe src="//giphy.com/embed/13Qs6ZmBALj4o8" width="480" height="472" frameBorder="0" class="giphy-embed" allowFullScreen></iframe><p><a href="https://giphy.com/gifs/13Qs6ZmBALj4o8">via GIPHY</a></p>
+<img src='http://www.xuliu.info/xtree/xtree.gif' />
 
 XTree Build Method for Developer to use:
 
