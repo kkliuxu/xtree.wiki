@@ -40,15 +40,16 @@ XTree Build Method for Developer to use:
     		<code>alert(tree.cachedSelectedNodes[index]);</code><br/>
     <code>}</code><br/>
     
-  
-	
-	<strong>7) hide and show children nodes from parent nodes</strong><br/>
-	<code>tree.hideChildNodesFromParentNode(parentNodeId);</code><br/>
-	<code>tree.showChildNodesFromParentNode(parentNodeId);</code><br/>
-	<strong>8) hide and remove children nodes from parent nodes</strong><br/> 
-	   so that we can update the children nodes by calling tree.addNodesForNode to refresh
-	   this method will update the cachedSelectedNodes storage while the hide and show won't update the cachedSelectedNodes<br/>
-	<code>tree.hideAndRemoveChildNodesFromParentNode(parentNodeId);</code><br/>
+   <strong>6) if a node is loading the, we can change the icon state.</strong><br/>
+    there are 3 states for the node (EXPANDED,COLLAPSED,BUSY,LEAF) when loading data and try to prepare the nodes, we can call BUSY. and after the data come back, then call EXPANDED or COLLAPSED to restore the state
+      LEAF is the last node of the tree.<br/>
+   	<code>tree.didClickedNode = function(node,expanding){</code><br/>
+		<code>if(expanding){</code><br/>
+			<code>alert('expanding' + node.htmlTitle);</code><br/>
+			<code>tree.changeNodeIconState(node, XTREE_NODE_STATE.BUSY);</code><br/>
+		<code>}</code><br/>
+		<code>else{alert('collapsing' + node.htmlTitle);}</code><br/>
+	<code>};</code><br/>
 	
 	<strong>9) check a parent node has child nodes or not</strong><br/>
 	<code>tree.isChildNodesExisted(parentNodeId);</code><br/>
