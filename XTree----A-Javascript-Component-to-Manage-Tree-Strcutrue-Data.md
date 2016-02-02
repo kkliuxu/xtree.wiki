@@ -4,8 +4,11 @@ XTree is an easy to use component for web developer to manage the directory tree
 
 Download the zip file and include xtree.js and xtree.css, then everything should work. no extra library is required.
 
-Example 1: Select all child nodes, create and delete.
+<strong>Example 1:</strong> Select all child nodes, create and delete.
 <img src='http://www.xuliu.info/xtree/xtree.gif' />
+
+<strong>Example 2:</strong> Select all parent nodes, create, delete and update.
+<img src='http://www.xuliu.info/xtree/xtree_p.gif' />
 
 XTree Build Method for Developer to use:
 
