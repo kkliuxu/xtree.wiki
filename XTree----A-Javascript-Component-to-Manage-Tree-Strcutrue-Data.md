@@ -20,15 +20,18 @@ XTree Build Method for Developer to use:
 
    <strong>2) load data and add nodes:</strong>
    <br/>
-	<code>var request = {url:"http://www.google.com",method:"GET",data:null,header:null};
-	tree.loadNodes(request,function(data,success){
-		var nodes = new Array();
-		nodes[0] = new xtreeNode("Sports", false);
-		nodes[1] = new xtreeNode("Food", true);
-		nodes[2] = new xtreeNode("Travel", false);
-		tree.addNodesForNode(null,nodes);
-	});
-	</code>
+   <div>
+		<code>
+		var request = {url:"http://www.google.com",method:"GET",data:null,header:null};<br/>
+		tree.loadNodes(request,function(data,success){<br/>
+			var nodes = new Array();<br/>
+			nodes[0] = new xtreeNode("Sports", false);<br/>
+			nodes[1] = new xtreeNode("Food", true);<br/>
+			nodes[2] = new xtreeNode("Travel", false);<br/>
+			tree.addNodesForNode(null,nodes);<br/>
+		});<br/>
+		</code>
+	</div>
    3) listen the node click event, it is different from selected. this just show the node is clicked
    	tree.didClickedNode = function(node,expanded){
 		if(expanded){alert('expanded' + node.htmlTitle);}
