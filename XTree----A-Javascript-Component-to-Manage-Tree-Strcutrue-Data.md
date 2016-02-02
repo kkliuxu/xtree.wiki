@@ -1,4 +1,11 @@
-# XTree - A Javascript Component to Manage Directory Tree Strcuture
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Insert title here</title>
+</head>
+<body>
+	# XTree - A Javascript Component to Manage Directory Tree Strcuture
 
 XTree is an easy to use component for web developer to manage the directory tree structure.
 
@@ -6,12 +13,14 @@ Download the zip file and include xtree.js and xtree.css, then everything should
 
 XTree Build Method for Developer to use:
 
-   <strong>1) initialize the xtreeNode</strong>. there are two ways.<code> new xtreeNode("node title", selected or not, <unique id>) </code>
+   <strong>1) initialize the xtreeNode</strong>. 
+	   <br/>there are two ways.<code> new xtreeNode("node title", selected or not, <unique id>) </code>
        <br/>1.1) without node id -> <code> new xtreeNode("Sports", false); </code>
        <br/>1.2) with node id -> <code>new xtreeNode("Sports", false, "uniqueId"); </code>
 
-   2) load data and add nodes:
-	var request = {url:"http://www.google.com",method:"GET",data:null,header:null};
+   <strong>2) load data and add nodes:</strong>
+   <br/>
+	<code>var request = {url:"http://www.google.com",method:"GET",data:null,header:null};
 	tree.loadNodes(request,function(data,success){
 		var nodes = new Array();
 		nodes[0] = new xtreeNode("Sports", false);
@@ -19,6 +28,7 @@ XTree Build Method for Developer to use:
 		nodes[2] = new xtreeNode("Travel", false);
 		tree.addNodesForNode(null,nodes);
 	});
+	</code>
    3) listen the node click event, it is different from selected. this just show the node is clicked
    	tree.didClickedNode = function(node,expanded){
 		if(expanded){alert('expanded' + node.htmlTitle);}
@@ -100,3 +110,6 @@ XTree Build Method for Developer to use:
 				tree.setAllChildNodesState(node.nodeId, checked);
 			}
 		};
+	
+</body>
+</html>
