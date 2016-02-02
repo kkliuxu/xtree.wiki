@@ -1,4 +1,4 @@
-	# XTree - A Javascript Component to Manage Directory Tree Strcuture
+# XTree - A Javascript Component to Manage Directory Tree Strcuture
 
 XTree is an easy to use component for web developer to manage the directory tree structure.
 
@@ -35,10 +35,10 @@ XTree Build Method for Developer to use:
 	<code>	else{alert('no-checked' + node.htmlTitle);}</code><br/>
 	<code>};</code><br/>
 	
-   <strong>5) get all selected xtreeNode</strong><br/>
-    <code>for(var index in tree.cachedSelectedNodes){</code><br/>
-    		<code>alert(tree.cachedSelectedNodes[index]);</code><br/>
-    <code>}</code><br/>
+   `<strong>5) get all selected xtreeNode</strong><br/>`
+    `<code>for(var index in tree.cachedSelectedNodes){</code><br/>`
+    		`<code>alert(tree.cachedSelectedNodes[index]);</code><br/>`
+    `<code>}</code><br/>`
     
    <strong>6) if a node is loading the, we can change the icon state.</strong><br/>
     there are 3 states for the node (EXPANDED,COLLAPSED,BUSY,LEAF) when loading data and try to prepare the nodes, we can call BUSY. and after the data come back, then call EXPANDED or COLLAPSED to restore the state
